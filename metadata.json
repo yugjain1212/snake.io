@@ -1,0 +1,5 @@
+{
+  "name": "Neon Snake.io",
+  "description": "A high-performance, multiplayer-style snake game clone built with React and HTML5 Canvas. Features smooth 360-degree movement, AI bots, boosting mechanics, and neon aesthetics.",
+  "requestFramePermissions": []
+}
